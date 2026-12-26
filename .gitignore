@@ -1,0 +1,7 @@
+data/
+artifacts/*.pt
+artifacts/*.pth
+artifacts/*.mp4
+__pycache__/
+.venv/
+.ipynb_checkpoints/
